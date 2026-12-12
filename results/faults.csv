@@ -1,0 +1,4 @@
+build,fault,case,control,detected,cycle,id
+original,drop_mul,immediate_raw,PASS,write_enable,36,2
+repaired,early_release,immediate_raw,PASS,stale_read,5,3
+repaired,drop_retry,collision,PASS,retry_required,37,33

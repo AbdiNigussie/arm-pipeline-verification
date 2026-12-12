@@ -1,0 +1,39 @@
+{
+  "distinct_programs": 1000,
+  "first_example": {
+    "PASS": "random_0013",
+    "exclusive_multiplier": "random_0004",
+    "flags": "random_0120",
+    "mul_launch": "random_0018",
+    "pending_waw": "random_0000",
+    "pipeline_write": "random_0091",
+    "retry_required": "random_0001",
+    "stale_read": "random_0014",
+    "store": "random_0017",
+    "write_value": "random_0007"
+  },
+  "original_first_outcomes": {
+    "PASS": 117,
+    "exclusive_multiplier": 114,
+    "flags": 1,
+    "mul_launch": 33,
+    "pending_waw": 131,
+    "pipeline_write": 3,
+    "retry_required": 439,
+    "stale_read": 120,
+    "store": 32,
+    "write_value": 10
+  },
+  "repaired_events": {
+    "blocked_reads": 13463,
+    "conflicts": 481,
+    "flushes": 306,
+    "instructions": 36539,
+    "multiplies": 1625,
+    "overlap": 22799,
+    "retries": 481
+  },
+  "repaired_pass": 1000,
+  "seed": 2027,
+  "workload_sha256": "d56a8c29e1450bdd88271b0f39c9f5f6ec29907e39400d01c51e723a37cb4ee8"
+}

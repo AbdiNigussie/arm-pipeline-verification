@@ -1,0 +1,13 @@
+op,predicate,events
+add,0,285
+add,1,28021
+and,1,591
+b,0,307
+b,1,306
+cmp,1,613
+ldr,1,1615
+mul,0,152
+mul,1,1625
+orr,1,603
+str,1,1782
+sub,1,639

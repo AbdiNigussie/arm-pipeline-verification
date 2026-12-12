@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One port, two writers · ARM trace lab</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f0f4f6;color:#16334a;font:16px/1.5 system-ui,sans-serif}
+main {margin:4vh auto;padding:0 20px 32px;max-width:946px}
+.kicker {text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:#176b63}
+h1 {font:700 clamp(30px,5vw,46px)/1.1 Georgia,serif;margin:.3em 0}
+.intro {max-width:780px}
+input {position:absolute;opacity:0;pointer-events:none}
+label {display:inline-block;padding:.49em .85em;font:600 16px/1.4 monospace;border:1px solid #a7bdc8;border-radius:6px;cursor:pointer;background:white}
+label:hover {background:#dae9f3}
+input:focus-visible+label {outline:3px solid #ba520e;outline-offset:2px}
+input:checked+label {background:#16334a;border-color:#16334a;color:white}
+section {display:none}
+.pair {display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+article {background:white;padding:18px 22px;border-radius:10px;border-top:5px solid var(--ink)}
+.original {--ink:#9b3e1f}
+.repaired {--ink:#08675a}
+h2 {margin:0 0 .6em;color:var(--ink);font-size:21px}
+.edge {font-weight:650;font-size:13px;color:#4b6173;border-bottom:1px solid #e3e9ed;padding:5px 0}
+dl,.write {display:grid;grid-template-columns:auto auto;gap:8px;font-size:14px}
+dd,.write b {margin:0;text-align:right;font-family:monospace;font-weight:bold}
+.write {padding:12px;background:#ecf1f5;border-radius:6px;color:var(--ink);align-items:center}
+.write b {font-size:18px}
+.note {background:#fff5dd;border-left:4px solid #cb7b16;padding:14px 20px}
+a {color:#155b86}
+footer {font-size:14px;color:#465e72}
+@media(max-width:740px){.pair{grid-template-columns:1fr}label{padding:.5em .4em}article{padding:14px}main{padding:0 12px}}
+@CSS@
+</style>
+<main>
+<div class="kicker">ARM trace lab　/　shared writeback</div>
+<h1>One port, two writers</h1>
+<p class="intro">At cycle 36, a multiply and a younger ADD both need the register file. Predict what happens to the ADD, then select cycle 37. Follow the values at the port, even when the pipeline requests something else.</p>
+<p class="kicker">Choose a cycle</p>
+@PICK@
+@STEPS@
+<footer>Each row samples the waveform just before the specified edge. Cycle 0 starts at the first fetch. Values are decimal unless marked in hex. The timescale comes from simulation.
+<p><a href="original_collision.vcd">Original VCD</a> · <a href="repaired_collision.vcd">Repaired VCD</a> · <a href="repaired_collision.jsonl">Event log</a> · <a href="first_divergence.txt">First divergence</a></p>
+</footer></main></html>

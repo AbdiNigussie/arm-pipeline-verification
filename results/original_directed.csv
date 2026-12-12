@@ -1,0 +1,27 @@
+program,status,cycle,check,dynamic_id,expected,observed,final_dump_matches
+immediate_raw,PASS,,,,,,1
+independent,PASS,,,,,,1
+waw,FAIL,5,pending_waw,3,False,True,0
+collision,FAIL,37,retry_required,33,1,0,0
+second_mul,FAIL,5,exclusive_multiplier,3,True,False,0
+chain,PASS,,,,,,1
+forward,PASS,,,,,,1
+stale_bypass,FAIL,41,write_value,5,18,70,0
+store_pending,FAIL,5,stale_read,3,False,True,0
+late_store,FAIL,9,stale_read,7,False,True,0
+load_use,PASS,,,,,,1
+branch_flush,PASS,,,,,,1
+late_flush,FAIL,9,pipeline_write,-,0,1,1
+no_branch,PASS,,,,,,1
+cond_false,PASS,,,,,,1
+mul_predicate,FAIL,5,mul_launch,3,0,1,0
+mov_after_r0,FAIL,4,write_value,1,7,14,0
+destination_zero,PASS,,,,,,1
+sign_wrap,PASS,,,,,,1
+flags,PASS,,,,,,1
+read_pc,PASS,,,,,,1
+countdown,PASS,,,,,,1
+reset_mid_mul,FAIL,10,reset_side_effect,-,"(0, 0, 0, 0, 0)","(1, 0, 1, 0, 0)",
+reset_inflight,FAIL,6,reset_side_effect,-,"(0, 0, 0, 0, 0)","(1, 1, 1, 0, 0)",
+reset_near_finish,FAIL,36,reset_side_effect,-,"(0, 0, 0, 0, 0)","(1, 0, 1, 0, 0)",
+overwrite_lost,FAIL,37,retry_required,33,1,0,1

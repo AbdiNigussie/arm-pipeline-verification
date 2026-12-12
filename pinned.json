@@ -1,0 +1,21 @@
+{
+  "repo": "AbdiNigussie/MotorControl-SoC",
+  "commit": "063eba85d8478b8a81c7bf296575f9af8969dc18",
+  "blobs": {
+    "ARM_MotorControl-SoC.srcs/sim_1/new/tb_Processor_System.v": "e367e7484ec56c04470c3e85c9cf8eb4632d7cf4",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/ALU.v": "5c73f9701051676b2ab3914afecec1d941fc6d34",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/ARM3.v": "092a3beac10c4cb40bc9652e8a52359b2e7474cc",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/CORDIC_Accelerator.v": "7a038cfa6f3ec57530bb4f128d6c67b7e32008ee",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/CondLogic.v": "87e325da5c36a8306f960ed2ffec12474d46fdd4",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/Decoder.v": "3c0bfc6f19e4c9e64d0e0f1d762b0ddcb515f2e4",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/Extend.v": "381425d147d25b407de028790441263af2dee188",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/Hazard unit.v": "c1b64f5425b5fc51885bfc6829907d9d39e30b91",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/MCycle.v": "4fb71932911be4df4f81830977ef60abb414bd9e",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/PWM_Generator.v": "fa9451516baebef8bbacad66488588a12dfc9db3",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/ProgramCounter.v": "e7f8ba3f26a4414c36244c7b7e815e05504affe5",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/RegisterFile.v": "f374ed74b34b121156c428a2352ada2beba92ac3",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/Shifter3.v": "7ae0341c5ba46af88629b6d469cbbea039a0167b",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/TOP_Nexys43.v": "09d8b8f6516c8dc96164781d32561f299f7bfcda",
+    "ARM_MotorControl-SoC.srcs/sources_1/new/Wrapper3.v": "31a636eaabacd9c5c658077cc1e82f7f9670b405"
+  }
+}

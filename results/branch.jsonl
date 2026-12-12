@@ -1,0 +1,19 @@
+{"cycle": 0, "id": 0, "pc": 0, "bits": "e28a1007", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 1, "id": 1, "pc": 4, "bits": "e28a2009", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 2, "id": 0, "pc": 0, "bits": "e28a1007", "valid": 1, "killed": 0, "event": "execute", "order": 0, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 2, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 3, "id": 1, "pc": 4, "bits": "e28a2009", "valid": 1, "killed": 0, "event": "execute", "order": 1, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 3, "id": 0, "pc": 0, "bits": "e28a1007", "valid": 1, "killed": 0, "event": "write", "rd": 1, "value": 7}
+{"cycle": 3, "id": 3, "pc": 12, "bits": "e3510007", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 4, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "execute", "order": 2, "op": "mul", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 4, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "launch", "rd": 3}
+{"cycle": 4, "id": 1, "pc": 4, "bits": "e28a2009", "valid": 1, "killed": 0, "event": "write", "rd": 2, "value": 9}
+{"cycle": 4, "id": 4, "pc": 16, "bits": "0a000001", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 5, "id": 3, "pc": 12, "bits": "e3510007", "valid": 1, "killed": 0, "event": "execute", "order": 3, "op": "cmp", "condition": 1, "flags": 6, "flag_en": 3, "branch": null}
+{"cycle": 5, "id": 5, "pc": 20, "bits": "e0080192", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 6, "id": 4, "pc": 16, "bits": "0a000001", "valid": 1, "killed": 0, "event": "execute", "order": 4, "op": "b", "condition": 1, "flags": 6, "flag_en": 0, "branch": 28}
+{"cycle": 6, "id": 5, "pc": 20, "bits": "e0080192", "valid": 1, "killed": 1, "event": "kill"}
+{"cycle": 7, "id": 6, "pc": 28, "bits": "e0834001", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 36, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "mul_complete", "rd": 3, "value": 63}
+{"cycle": 38, "id": 6, "pc": 28, "bits": "e0834001", "valid": 1, "killed": 0, "event": "execute", "order": 5, "op": "add", "condition": 1, "flags": 6, "flag_en": 0, "branch": null}
+{"cycle": 39, "id": 6, "pc": 28, "bits": "e0834001", "valid": 1, "killed": 0, "event": "write", "rd": 4, "value": 70}

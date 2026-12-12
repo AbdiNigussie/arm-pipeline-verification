@@ -1,0 +1,3 @@
+trigger addr=00000b00 data=0000c910
+starts=1 iterations=16 x=46341 y=46342 r0=738197504 r4=0 r5=0 pc=96
+Simulation Complete. Check the waveform for PWM outputs!

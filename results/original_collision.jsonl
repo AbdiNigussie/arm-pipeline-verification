@@ -1,0 +1,107 @@
+{"cycle": 0, "id": 0, "pc": 0, "bits": "e28a1007", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 1, "id": 1, "pc": 4, "bits": "e28a2009", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 2, "id": 0, "pc": 0, "bits": "e28a1007", "valid": 1, "killed": 0, "event": "execute", "order": 0, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 2, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 3, "id": 1, "pc": 4, "bits": "e28a2009", "valid": 1, "killed": 0, "event": "execute", "order": 1, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 3, "id": 0, "pc": 0, "bits": "e28a1007", "valid": 1, "killed": 0, "event": "write", "rd": 1, "value": 7}
+{"cycle": 3, "id": 3, "pc": 12, "bits": "e28a600b", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 4, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "execute", "order": 2, "op": "mul", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 4, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "launch", "rd": 3}
+{"cycle": 4, "id": 1, "pc": 4, "bits": "e28a2009", "valid": 1, "killed": 0, "event": "write", "rd": 2, "value": 9}
+{"cycle": 4, "id": 4, "pc": 16, "bits": "e28a700e", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 5, "id": 3, "pc": 12, "bits": "e28a600b", "valid": 1, "killed": 0, "event": "execute", "order": 3, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 5, "id": 5, "pc": 20, "bits": "e28a8011", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 6, "id": 4, "pc": 16, "bits": "e28a700e", "valid": 1, "killed": 0, "event": "execute", "order": 4, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 6, "id": 3, "pc": 12, "bits": "e28a600b", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 11}
+{"cycle": 6, "id": 6, "pc": 24, "bits": "e28a6014", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 7, "id": 5, "pc": 20, "bits": "e28a8011", "valid": 1, "killed": 0, "event": "execute", "order": 5, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 7, "id": 4, "pc": 16, "bits": "e28a700e", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 14}
+{"cycle": 7, "id": 7, "pc": 28, "bits": "e28a7017", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 8, "id": 6, "pc": 24, "bits": "e28a6014", "valid": 1, "killed": 0, "event": "execute", "order": 6, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 8, "id": 5, "pc": 20, "bits": "e28a8011", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 17}
+{"cycle": 8, "id": 8, "pc": 32, "bits": "e28a801a", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 9, "id": 7, "pc": 28, "bits": "e28a7017", "valid": 1, "killed": 0, "event": "execute", "order": 7, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 9, "id": 6, "pc": 24, "bits": "e28a6014", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 20}
+{"cycle": 9, "id": 9, "pc": 36, "bits": "e28a601d", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 10, "id": 8, "pc": 32, "bits": "e28a801a", "valid": 1, "killed": 0, "event": "execute", "order": 8, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 10, "id": 7, "pc": 28, "bits": "e28a7017", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 23}
+{"cycle": 10, "id": 10, "pc": 40, "bits": "e28a7020", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 11, "id": 9, "pc": 36, "bits": "e28a601d", "valid": 1, "killed": 0, "event": "execute", "order": 9, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 11, "id": 8, "pc": 32, "bits": "e28a801a", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 26}
+{"cycle": 11, "id": 11, "pc": 44, "bits": "e28a8023", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 12, "id": 10, "pc": 40, "bits": "e28a7020", "valid": 1, "killed": 0, "event": "execute", "order": 10, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 12, "id": 9, "pc": 36, "bits": "e28a601d", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 29}
+{"cycle": 12, "id": 12, "pc": 48, "bits": "e28a6026", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 13, "id": 11, "pc": 44, "bits": "e28a8023", "valid": 1, "killed": 0, "event": "execute", "order": 11, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 13, "id": 10, "pc": 40, "bits": "e28a7020", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 32}
+{"cycle": 13, "id": 13, "pc": 52, "bits": "e28a7029", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 14, "id": 12, "pc": 48, "bits": "e28a6026", "valid": 1, "killed": 0, "event": "execute", "order": 12, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 14, "id": 11, "pc": 44, "bits": "e28a8023", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 35}
+{"cycle": 14, "id": 14, "pc": 56, "bits": "e28a802c", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 15, "id": 13, "pc": 52, "bits": "e28a7029", "valid": 1, "killed": 0, "event": "execute", "order": 13, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 15, "id": 12, "pc": 48, "bits": "e28a6026", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 38}
+{"cycle": 15, "id": 15, "pc": 60, "bits": "e28a602f", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 16, "id": 14, "pc": 56, "bits": "e28a802c", "valid": 1, "killed": 0, "event": "execute", "order": 14, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 16, "id": 13, "pc": 52, "bits": "e28a7029", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 41}
+{"cycle": 16, "id": 16, "pc": 64, "bits": "e28a7032", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 17, "id": 15, "pc": 60, "bits": "e28a602f", "valid": 1, "killed": 0, "event": "execute", "order": 15, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 17, "id": 14, "pc": 56, "bits": "e28a802c", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 44}
+{"cycle": 17, "id": 17, "pc": 68, "bits": "e28a8035", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 18, "id": 16, "pc": 64, "bits": "e28a7032", "valid": 1, "killed": 0, "event": "execute", "order": 16, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 18, "id": 15, "pc": 60, "bits": "e28a602f", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 47}
+{"cycle": 18, "id": 18, "pc": 72, "bits": "e28a6038", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 19, "id": 17, "pc": 68, "bits": "e28a8035", "valid": 1, "killed": 0, "event": "execute", "order": 17, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 19, "id": 16, "pc": 64, "bits": "e28a7032", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 50}
+{"cycle": 19, "id": 19, "pc": 76, "bits": "e28a703b", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 20, "id": 18, "pc": 72, "bits": "e28a6038", "valid": 1, "killed": 0, "event": "execute", "order": 18, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 20, "id": 17, "pc": 68, "bits": "e28a8035", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 53}
+{"cycle": 20, "id": 20, "pc": 80, "bits": "e28a803e", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 21, "id": 19, "pc": 76, "bits": "e28a703b", "valid": 1, "killed": 0, "event": "execute", "order": 19, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 21, "id": 18, "pc": 72, "bits": "e28a6038", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 56}
+{"cycle": 21, "id": 21, "pc": 84, "bits": "e28a6041", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 22, "id": 20, "pc": 80, "bits": "e28a803e", "valid": 1, "killed": 0, "event": "execute", "order": 20, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 22, "id": 19, "pc": 76, "bits": "e28a703b", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 59}
+{"cycle": 22, "id": 22, "pc": 88, "bits": "e28a7044", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 23, "id": 21, "pc": 84, "bits": "e28a6041", "valid": 1, "killed": 0, "event": "execute", "order": 21, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 23, "id": 20, "pc": 80, "bits": "e28a803e", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 62}
+{"cycle": 23, "id": 23, "pc": 92, "bits": "e28a8047", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 24, "id": 22, "pc": 88, "bits": "e28a7044", "valid": 1, "killed": 0, "event": "execute", "order": 22, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 24, "id": 21, "pc": 84, "bits": "e28a6041", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 65}
+{"cycle": 24, "id": 24, "pc": 96, "bits": "e28a604a", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 25, "id": 23, "pc": 92, "bits": "e28a8047", "valid": 1, "killed": 0, "event": "execute", "order": 23, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 25, "id": 22, "pc": 88, "bits": "e28a7044", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 68}
+{"cycle": 25, "id": 25, "pc": 100, "bits": "e28a704d", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 26, "id": 24, "pc": 96, "bits": "e28a604a", "valid": 1, "killed": 0, "event": "execute", "order": 24, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 26, "id": 23, "pc": 92, "bits": "e28a8047", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 71}
+{"cycle": 26, "id": 26, "pc": 104, "bits": "e28a8050", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 27, "id": 25, "pc": 100, "bits": "e28a704d", "valid": 1, "killed": 0, "event": "execute", "order": 25, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 27, "id": 24, "pc": 96, "bits": "e28a604a", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 74}
+{"cycle": 27, "id": 27, "pc": 108, "bits": "e28a6053", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 28, "id": 26, "pc": 104, "bits": "e28a8050", "valid": 1, "killed": 0, "event": "execute", "order": 26, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 28, "id": 25, "pc": 100, "bits": "e28a704d", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 77}
+{"cycle": 28, "id": 28, "pc": 112, "bits": "e28a7056", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 29, "id": 27, "pc": 108, "bits": "e28a6053", "valid": 1, "killed": 0, "event": "execute", "order": 27, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 29, "id": 26, "pc": 104, "bits": "e28a8050", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 80}
+{"cycle": 29, "id": 29, "pc": 116, "bits": "e28a8059", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 30, "id": 28, "pc": 112, "bits": "e28a7056", "valid": 1, "killed": 0, "event": "execute", "order": 28, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 30, "id": 27, "pc": 108, "bits": "e28a6053", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 83}
+{"cycle": 30, "id": 30, "pc": 120, "bits": "e28a605c", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 31, "id": 29, "pc": 116, "bits": "e28a8059", "valid": 1, "killed": 0, "event": "execute", "order": 29, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 31, "id": 28, "pc": 112, "bits": "e28a7056", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 86}
+{"cycle": 31, "id": 31, "pc": 124, "bits": "e28a705f", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 32, "id": 30, "pc": 120, "bits": "e28a605c", "valid": 1, "killed": 0, "event": "execute", "order": 30, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 32, "id": 29, "pc": 116, "bits": "e28a8059", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 89}
+{"cycle": 32, "id": 32, "pc": 128, "bits": "e28a8062", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 33, "id": 31, "pc": 124, "bits": "e28a705f", "valid": 1, "killed": 0, "event": "execute", "order": 31, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 33, "id": 30, "pc": 120, "bits": "e28a605c", "valid": 1, "killed": 0, "event": "write", "rd": 6, "value": 92}
+{"cycle": 33, "id": 33, "pc": 132, "bits": "e28a6065", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 34, "id": 32, "pc": 128, "bits": "e28a8062", "valid": 1, "killed": 0, "event": "execute", "order": 32, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 34, "id": 31, "pc": 124, "bits": "e28a705f", "valid": 1, "killed": 0, "event": "write", "rd": 7, "value": 95}
+{"cycle": 34, "id": 34, "pc": 136, "bits": "e28a7068", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 35, "id": 33, "pc": 132, "bits": "e28a6065", "valid": 1, "killed": 0, "event": "execute", "order": 33, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 35, "id": 32, "pc": 128, "bits": "e28a8062", "valid": 1, "killed": 0, "event": "write", "rd": 8, "value": 98}
+{"cycle": 35, "id": 35, "pc": 140, "bits": "e28a806b", "valid": 1, "killed": 0, "event": "accept"}
+{"cycle": 36, "id": 34, "pc": 136, "bits": "e28a7068", "valid": 1, "killed": 0, "event": "execute", "order": 34, "op": "add", "condition": 1, "flags": 0, "flag_en": 0, "branch": null}
+{"cycle": 36, "id": 33, "pc": 132, "bits": "e28a6065", "valid": 1, "killed": 0, "event": "deferred", "winner": 2}
+{"cycle": 36, "id": 2, "pc": 8, "bits": "e0030192", "valid": 1, "killed": 0, "event": "mul_complete", "rd": 3, "value": 63}
+{"cycle": 36, "id": 36, "pc": 144, "bits": "e0834001", "valid": 1, "killed": 0, "event": "accept"}

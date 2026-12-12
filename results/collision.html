@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One port, two writers · ARM trace lab</title>
+<style>
+* {box-sizing:border-box}
+body {margin:0;background:#f0f4f6;color:#16334a;font:16px/1.5 system-ui,sans-serif}
+main {margin:4vh auto;padding:0 20px 32px;max-width:946px}
+.kicker {text-transform:uppercase;letter-spacing:.14em;font-size:12px;font-weight:800;color:#176b63}
+h1 {font:700 clamp(30px,5vw,46px)/1.1 Georgia,serif;margin:.3em 0}
+.intro {max-width:780px}
+input {position:absolute;opacity:0;pointer-events:none}
+label {display:inline-block;padding:.49em .85em;font:600 16px/1.4 monospace;border:1px solid #a7bdc8;border-radius:6px;cursor:pointer;background:white}
+label:hover {background:#dae9f3}
+input:focus-visible+label {outline:3px solid #ba520e;outline-offset:2px}
+input:checked+label {background:#16334a;border-color:#16334a;color:white}
+section {display:none}
+.pair {display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}
+article {background:white;padding:18px 22px;border-radius:10px;border-top:5px solid var(--ink)}
+.original {--ink:#9b3e1f}
+.repaired {--ink:#08675a}
+h2 {margin:0 0 .6em;color:var(--ink);font-size:21px}
+.edge {font-weight:650;font-size:13px;color:#4b6173;border-bottom:1px solid #e3e9ed;padding:5px 0}
+dl,.write {display:grid;grid-template-columns:auto auto;gap:8px;font-size:14px}
+dd,.write b {margin:0;text-align:right;font-family:monospace;font-weight:bold}
+.write {padding:12px;background:#ecf1f5;border-radius:6px;color:var(--ink);align-items:center}
+.write b {font-size:18px}
+.note {background:#fff5dd;border-left:4px solid #cb7b16;padding:14px 20px}
+a {color:#155b86}
+footer {font-size:14px;color:#465e72}
+@media(max-width:740px){.pair{grid-template-columns:1fr}label{padding:.5em .4em}article{padding:14px}main{padding:0 12px}}
+#t34:checked ~ #s34 {display:block}
+#t35:checked ~ #s35 {display:block}
+#t36:checked ~ #s36 {display:block}
+#t37:checked ~ #s37 {display:block}
+#t38:checked ~ #s38 {display:block}
+#t39:checked ~ #s39 {display:block}
+#t40:checked ~ #s40 {display:block}
+</style>
+<main>
+<div class="kicker">ARM trace lab　/　shared writeback</div>
+<h1>One port, two writers</h1>
+<p class="intro">At cycle 36, a multiply and a younger ADD both need the register file. Predict what happens to the ADD, then select cycle 37. Follow the values at the port, even when the pipeline requests something else.</p>
+<p class="kicker">Choose a cycle</p>
+<input type="radio" name="tick" id="t34"><label for="t34">34</label>
+<input type="radio" name="tick" id="t35"><label for="t35">35</label>
+<input type="radio" name="tick" id="t36" checked><label for="t36">36</label>
+<input type="radio" name="tick" id="t37"><label for="t37">37</label>
+<input type="radio" name="tick" id="t38"><label for="t38">38</label>
+<input type="radio" name="tick" id="t39"><label for="t39">39</label>
+<input type="radio" name="tick" id="t40"><label for="t40">40</label>
+<section id="s34"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 405 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 410 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a705f</dd>
+    <dt>Pipeline request</dt><dd>R7 ← 95</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R7 ← 95</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 405 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 410 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a705f</dd>
+    <dt>Pipeline request</dt><dd>R7 ← 95</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R7 ← 95</b></div></article></div><p class="note"><strong>Cycle 34</strong>　The multiplier is still busy. Independent results can use the register file. Find the request that reaches W two clocks from now.</p></section>
+<section id="s35"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 415 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 420 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a8062</dd>
+    <dt>Pipeline request</dt><dd>R8 ← 98</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R8 ← 98</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 415 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 420 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a8062</dd>
+    <dt>Pipeline request</dt><dd>R8 ← 98</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R8 ← 98</b></div></article></div><p class="note"><strong>Cycle 35</strong>　The next falling edge has two contenders. Predict where the younger result will wait if the multiplier wins.</p></section>
+<section id="s36"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 425 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 430 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a6065</dd>
+    <dt>Pipeline request</dt><dd>R6 ← 101</dd>
+    <dt>Mul_Done before ↓</dt><dd>1</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R3 ← 63</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 425 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 430 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a6065</dd>
+    <dt>Pipeline request</dt><dd>R6 ← 101</dd>
+    <dt>Mul_Done before ↓</dt><dd>1</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R3 ← 63</b></div></article></div><p class="note"><strong>Cycle 36</strong>　ID 2 wins the shared port for 7 × 9. The ordinary pipeline is also offering ID 33. Which signal must still be high at the next rising edge?</p></section>
+<section id="s37"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 435 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 440 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a7068</dd>
+    <dt>Pipeline request</dt><dd>R7 ← 104</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R7 ← 104</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 435 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>1 · hold W</dd></dl>
+    <div class="edge">↓ 440 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a6065</dd>
+    <dt>Pipeline request</dt><dd>R6 ← 101</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R6 ← 101</b></div></article></div><p class="note"><strong>Cycle 37</strong>　The original completion pulse has ended. W advances and loses ID 33. The proposed repair remembers the conflict, holds W and writes 101 to R6.</p></section>
+<section id="s38"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 445 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 450 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a806b</dd>
+    <dt>Pipeline request</dt><dd>R8 ← 107</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R8 ← 107</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 445 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 450 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a7068</dd>
+    <dt>Pipeline request</dt><dd>R7 ← 104</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R7 ← 104</b></div></article></div><p class="note"><strong>Cycle 38</strong>　The held stage can now move. Find the write to R7 that the original performed one cycle earlier. The retry costs one tick.</p></section>
+<section id="s39"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 455 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 460 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe0834001</dd>
+    <dt>Pipeline request</dt><dd>R4 ← 70</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R4 ← 70</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 455 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 460 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe28a806b</dd>
+    <dt>Pipeline request</dt><dd>R8 ← 107</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R8 ← 107</b></div></article></div><p class="note"><strong>Cycle 39</strong>　The original writes the final sum. That sum depends on the multiply and R1, so checking it alone would miss the lost independent write.</p></section>
+<section id="s40"><div class="pair"><article class="original"><h2>Original core</h2>
+    <div class="edge">↑ 465 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 470 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xf0000000</dd>
+    <dt>Pipeline request</dt><dd>Idle</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>Idle</b></div></article><article class="repaired"><h2>Repair overlay</h2>
+    <div class="edge">↑ 465 ns · stage update</div>
+    <dl><dt>Real_StallW before ↑</dt><dd>0 · advance W</dd></dl>
+    <div class="edge">↓ 470 ns · register file</div>
+    <dl><dt>Instruction in W</dt><dd>0xe0834001</dd>
+    <dt>Pipeline request</dt><dd>R4 ← 70</dd>
+    <dt>Mul_Done before ↓</dt><dd>0</dd></dl>
+    <div class="write"><span>Actual port write</span><b>R4 ← 70</b></div></article></div><p class="note"><strong>Cycle 40</strong>　The repaired version now writes the same sum. R6 distinguishes the two outcomes. In the separate overwrite_lost case a later write hides the loss.</p></section>
+<footer>Each row samples the waveform just before the specified edge. Cycle 0 starts at the first fetch. Values are decimal unless marked in hex. The timescale comes from simulation.
+<p><a href="original_collision.vcd">Original VCD</a> · <a href="repaired_collision.vcd">Repaired VCD</a> · <a href="repaired_collision.jsonl">Event log</a> · <a href="first_divergence.txt">First divergence</a></p>
+</footer></main></html>

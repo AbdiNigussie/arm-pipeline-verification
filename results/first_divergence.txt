@@ -1,0 +1,2 @@
+cycle=37 id=33 check=retry_required expected=1 observed=0
+python run.py --replay collision
